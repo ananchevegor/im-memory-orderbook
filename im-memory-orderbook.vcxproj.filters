@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="src">
+      <UniqueIdentifier>{386bef00-b463-4223-a434-f77c8eb8b9b0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\code">
+      <UniqueIdentifier>{5b436517-e538-4ee9-9e69-fa975f2ede1c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\app">
+      <UniqueIdentifier>{43124917-e945-4832-a22e-9c98ee5352df}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\bench">
+      <UniqueIdentifier>{393b14ab-40a6-4a1d-badb-ff0653dd7618}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include">
+      <UniqueIdentifier>{0d07b4f3-ed3a-46f6-8cac-c8976482a26c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\core">
+      <UniqueIdentifier>{ee65a8e9-68fa-4920-b6ef-7cb2f7a67607}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\app">
+      <UniqueIdentifier>{c6abc849-bcea-4094-9c4f-49dc730426a9}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>src\app</Filter>
+    </ClCompile>
+    <ClCompile Include="OrderBook.cpp">
+      <Filter>include\core</Filter>
+    </ClCompile>
+    <ClCompile Include="User.cpp">
+      <Filter>include\core</Filter>
+    </ClCompile>
+    <ClCompile Include="Currency.cpp">
+      <Filter>include\core</Filter>
+    </ClCompile>
+    <ClCompile Include="Seller.cpp">
+      <Filter>include\core</Filter>
+    </ClCompile>
+    <ClCompile Include="Buyer.cpp">
+      <Filter>include\core</Filter>
+    </ClCompile>
+    <ClCompile Include="TransactionsInserter.cpp">
+      <Filter>include\core</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="cpp_conversation_summary.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="OrderBook.h">
+      <Filter>include\core</Filter>
+    </ClInclude>
+    <ClInclude Include="User.h">
+      <Filter>include\core</Filter>
+    </ClInclude>
+    <ClInclude Include="Currency.h">
+      <Filter>include\core</Filter>
+    </ClInclude>
+    <ClInclude Include="Seller.h">
+      <Filter>include\core</Filter>
+    </ClInclude>
+    <ClInclude Include="Buyer.h">
+      <Filter>include\core</Filter>
+    </ClInclude>
+    <ClInclude Include="TransactionsInserter.h">
+      <Filter>include\core</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

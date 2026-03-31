@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="im-memory-orderbook.vcxproj" Id="1df03347-1dd8-442d-81c2-ac61618edc05" />
+  <Project Path="PerformanceTests2/PerformanceTests2.vcxproj" />
+
+</Solution>
